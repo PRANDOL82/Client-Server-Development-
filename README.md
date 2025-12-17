@@ -1,1 +1,11 @@
 # Client-Server-Development-
+In this course, I submitted my final dashboard code and README file from Project Two to my GitHub portfolio. This artifact demonstrates my ability to integrate database operations with a user-facing dashboard, showcasing both technical proficiency and thoughtful design.
+
+Writing Maintainable, Readable, and Adaptable Programs
+I focus on modular design, clear documentation, and consistent coding practices to ensure my programs are maintainable and adaptable. For example, the CRUD Python module I built in Project One allowed me to connect dashboard widgets to the database in Project Two without rewriting core logic. This separation of concerns made the code easier to debug, reuse, and extend. The advantage of this approach is that the CRUD module can be applied to other projects—whether connecting to a different dashboard, supporting new queries, or integrating with another client’s system—without significant changes to the underlying logic.
+
+Approaching Problems as a Computer Scientist
+When Grazioso Salvare requested specific database and dashboard requirements, I approached the problem by breaking it into smaller, manageable tasks: defining the data schema, implementing CRUD operations, and designing the dashboard interface. Compared to earlier assignments, this project required me to think more about scalability and user needs rather than just meeting technical requirements. In the future, I would continue using strategies such as entity-relationship modeling, modular coding, and iterative testing to design databases that meet diverse client requests while remaining flexible for future updates.
+
+The Role of Computer Scientists
+Computer scientists solve problems by designing systems that make data accessible, reliable, and actionable. This matters because organizations depend on accurate information to make decisions and improve efficiency. My work on the Grazioso Salvare project helps the company by providing a dashboard that streamlines access to animal rescue data, enabling staff to quickly analyze and act on information. By building tools that are both functional and user-friendly, computer scientists empower companies to focus on their mission rather than technical obstacles.
